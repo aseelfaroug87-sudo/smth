@@ -1,0 +1,23 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "silent_eclipse"
+version = "${mod_version}"
+displayName = "Silent Eclipse Menu"
+description = '''A psychological dark-fantasy main menu with an eclipse scene, state-driven colour and music-reactive motion.'''
+
+[[dependencies.silent_eclipse]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.silent_eclipse]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "CLIENT"
